@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f6">
+<title>Pink Paradise | Digital Planners & Templates</title>
+<style>
+:root{--pink:#ef78a8;--deep:#b83f75;--pale:#fff0f6;--paler:#fff8fb;--ink:#4c3541;--muted:#8b7180;--line:#f4d8e4;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paler);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button,a{font:inherit}
+a{color:inherit;text-decoration:none}
+.topnote{text-align:center;background:#f9dce8;padding:9px 16px;font:12px Arial,sans-serif;letter-spacing:.08em;color:#78445c}
+header{position:sticky;top:0;z-index:5;background:#fffafcE8;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:25px;font-weight:bold;color:var(--deep);letter-spacing:.02em}
+.brand span{color:var(--pink)}
+.navlinks{display:flex;align-items:center;gap:25px;font:13px Arial,sans-serif;color:#765a68}
+.navlinks a:hover{color:var(--deep)}
+.cartbtn,.primary,.secondary{border:0;cursor:pointer;border-radius:999px;transition:.2s}
+.cartbtn{background:var(--pale);color:var(--deep);padding:11px 16px;font:13px Arial,sans-serif}
+.cartbtn:hover,.secondary:hover{background:#f9dce8}
+.hero{max-width:1120px;margin:0 auto;padding:68px 22px 58px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--deep)}
+h1{font-size:clamp(43px,6vw,72px);line-height:1.02;margin:17px 0;color:#663c52;font-weight:normal}
+h1 em{color:var(--pink);font-style:italic}
+.hero p{font:16px/1.8 Arial,sans-serif;color:var(--muted);max-width:490px}
+.primary{display:inline-block;background:var(--deep);color:white;padding:14px 23px;font:13px Arial,sans-serif;margin-top:16px;box-shadow:0 7px 18px #b83f7525}
+.primary:hover{transform:translateY(-2px);background:#9e315f}
+.hero-art{min-height:360px;border-radius:48% 48% 22px 22px;background:linear-gradient(145deg,#fbd7e6,#fcecf2 60%,#f8c5d9);position:relative;display:grid;place-items:center;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #fff9;width:260px;height:260px;border-radius:50%}
+.hero-art:after{width:330px;height:330px}
+.paper{position:relative;z-index:1;background:#fffdfd;width:220px;min-height:270px;padding:24px 21px;transform:rotate(-5deg);box-shadow:0 18px 35px #9f527033;border-radius:7px}
+.paper small{font:10px Arial,sans-serif;letter-spacing:.18em;color:var(--pink)}
+.paper h3{font-size:27px;font-weight:normal;margin:13px 0 17px;color:#8f4b69}
+.paperline{height:1px;background:#f1d8e2;margin:13px 0}
+.papercheck{font:11px Arial,sans-serif;color:#997d8a;margin:12px 0}
+.sticker{position:absolute;z-index:2;background:#fff8fb;color:#b83f75;border-radius:50%;width:80px;height:80px;display:grid;place-items:center;text-align:center;font:12px Arial,sans-serif;line-height:1.3;right:9%;bottom:14%;transform:rotate(9deg);box-shadow:0 8px 18px #a64c7220}
+.section{max-width:1120px;margin:auto;padding:48px 22px}
+.sectionhead{text-align:center;margin-bottom:28px}
+.sectionhead .eyebrow{margin-bottom:10px}
+h2{font-size:38px;font-weight:normal;margin:0 0 10px;color:#663c52}
+.sectionhead p{font:14px Arial,sans-serif;color:var(--muted)}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:25px 0 30px}
+.filter{border:1px solid var(--line);background:white;color:#87566d;padding:9px 15px;border-radius:999px;font:12px Arial,sans-serif;cursor:pointer}
+.filter.active,.filter:hover{background:var(--deep);border-color:var(--deep);color:white}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 22px #8e45600a}
+.cover{height:210px;display:grid;place-items:center;padding:20px;position:relative;overflow:hidden}
+.cover.one{background:#f9dce8}.cover.two{background:#f6e5f3}.cover.three{background:#fcebdc}.cover.four{background:#e9e5f8}.cover.five{background:#f8e9ed}.cover.six{background:#e8f0e8}
+.mini{width:145px;height:170px;background:#fffdfd;border-radius:5px;box-shadow:0 10px 24px #74415c25;padding:17px 14px;transform:rotate(-4deg);text-align:left}
+.mini b{display:block;color:#a94e76;font-size:17px;font-weight:normal;margin:8px 0 12px}
+.mini small{font:8px Arial,sans-serif;letter-spacing:.14em;color:#c47b9a}
+.mini i{display:block;height:1px;background:#efd8e2;margin:10px 0}
+.mini span{display:block;font:8px Arial,sans-serif;color:#9e8792;margin:7px 0}
+.cardbody{padding:18px}
+.cardbody h3{font-size:21px;font-weight:normal;margin:0 0 7px}
+.cardbody p{font:12px/1.6 Arial,sans-serif;color:var(--muted);min-height:39px;margin:0 0 15px}
+.cardbottom{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font:15px Arial,sans-serif;color:var(--deep);font-weight:bold}
+.secondary{background:var(--pale);color:var(--deep);padding:10px 14px;font:12px Arial,sans-serif}
+.about{background:#fff0f6;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aboutinner{max-width:850px;margin:auto;text-align:center;padding:55px 22px}
+.aboutinner p{font:14px/1.9 Arial,sans-serif;color:#826b78}
+.footer{padding:30px 22px;text-align:center;color:#997d8b;font:11px/1.8 Arial,sans-serif}
+.drawerback{position:fixed;inset:0;background:#38202b66;z-index:10;display:none}
+.drawerback.show{display:block}
+.drawer{position:absolute;right:0;top:0;height:100%;width:min(420px,100%);background:#fffafd;padding:25px;overflow:auto;box-shadow:-10px 0 30px #4c26331a}
+.drawerhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}
+.drawerhead h2{font-size:27px}
+.close{border:0;background:transparent;color:var(--deep);font-size:25px;cursor:pointer}
+.cartitem{display:flex;justify-content:space-between;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);font:13px Arial,sans-serif}
+.remove{border:0;background:transparent;color:#a64d73;cursor:pointer;font-size:12px}
+.carttotal{display:flex;justify-content:space-between;margin:20px 0;font:15px Arial,sans-serif}
+.checkoutnote{background:#fff0f6;border-radius:12px;padding:14px;font:12px/1.6 Arial,sans-serif;color:#80566b}
+.empty{font:14px Arial,sans-serif;color:var(--muted);padding:30px 0}
+.modal{position:fixed;inset:0;z-index:20;background:#38202b77;display:none;place-items:center;padding:20px}
+.modal.show{display:grid}
+.modalbox{max-width:470px;width:100%;background:#fffafd;border-radius:20px;padding:28px;position:relative}
+.modalbox h2{font-size:30px}
+.modalbox p{font:13px/1.7 Arial,sans-serif;color:var(--muted)}
+.modalbox .close{position:absolute;right:18px;top:15px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:45px;gap:30px}.hero-art{min-height:300px}.products{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.navlinks a{display:none}}
+@media(max-width:500px){.products{grid-template-columns:1fr}.cover{height:225px}.brand{font-size:21px}h2{font-size:32px}.section{padding:38px 17px}}
+</style>
+</head>
+<body>
+<div class="topnote">A LITTLE SPACE FOR BIG PLANS ✿ MADE WITH LOVE</div>
+<header><nav class="nav">
+  <a class="brand" href="#">Pink <span>Paradise</span> ♡</a>
+  <div class="navlinks"><a href="#shop">THE SHOP</a><a href="#about">OUR STORY</a></div>
+  <button class="cartbtn" id="openCart">♡ BAG (<span id="cartCount">0</span>)</button>
+</nav></header>
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Plan pretty · Dream big</div>
+    <h1>A softer way<br>to <em>get things</em><br>done.</h1>
+    <p>Pretty, practical digital planners and templates to help make everyday life feel a little more organised — and a lot more you.</p>
+    <a class="primary" href="#shop">EXPLORE THE COLLECTION&nbsp; →</a>
+  </div>
+  <div class="hero-art" aria-label="Decorative planner illustration">
+    <div class="paper"><small>THE LITTLE PLANNER</small><h3>Make today<br>lovely.</h3><div class="paperline"></div><div class="papercheck">♡ &nbsp; today's priorities</div><div class="paperline"></div><div class="papercheck">♡ &nbsp; little things to do</div><div class="paperline"></div><div class="papercheck">♡ &nbsp; a moment for me</div></div>
+    <div class="sticker">dream<br>♡<br>plan</div>
+  </div>
+</section>
+<section class="section" id="shop">
+  <div class="sectionhead"><div class="eyebrow">The collection</div><h2>Find your happy plan</h2><p>Thoughtful little tools for your everyday.</p></div>
+  <div class="filters" aria-label="Product filters">
+    <button class="filter active" data-filter="all">All goodies</button><button class="filter" data-filter="planner">Planners</button><button class="filter" data-filter="template">Templates</button>
+  </div>
+  <div class="products" id="products">
+    <article class="card" data-category="planner"><div class="cover one"><div class="mini"><small>WEEKLY EDITION</small><b>My lovely<br>week</b><i></i><span>MON · little goals</span><i></i><span>TUE · to-do list</span><i></i><span>WEEKEND · me time</span></div></div><div class="cardbody"><h3>Lovely Week Planner</h3><p>A simple weekly layout for plans, priorities and little wins.</p><div class="cardbottom"><span class="price">€3.00</span><button class="secondary add" data-id="week">Add to bag</button></div></div></article>
+    <article class="card" data-category="planner"><div class="cover two"><div class="mini"><small>DAILY RESET</small><b>One day<br>at a time</b><i></i><span>TOP THREE THINGS</span><i></i><span>NOTES & IDEAS</span><i></i><span>GRATITUDE</span></div></div><div class="cardbody"><h3>Daily Reset Planner</h3><p>A calm daily page for tasks, notes and a fresh start.</p><div class="cardbottom"><span class="price">€2.50</span><button class="secondary add" data-id="daily">Add to bag</button></div></div></article>
+    <article class="card" data-category="template"><div class="cover three"><div class="mini"><small>STUDY CLUB</small><b>Study<br>session</b><i></i><span>SUBJECT & DATE</span><i></i><span>FOCUS GOAL</span><i></i><span>BREAK TIME</span></div></div><div class="cardbody"><h3>Study Session Template</h3><p>Organise a study session with goals and break reminders.</p><div class="cardbottom"><span class="price">€2.00</span><button class="secondary add" data-id="study">Add to bag</button></div></div></article>
+    <article class="card" data-category="template"><div class="cover four"><div class="mini"><small>THE CHECK-IN</small><b>Little<br>habits</b><i></i><span>WATER · READ · REST</span><i></i><span>MOVE · CREATE</span><i></i><span>TRACK YOUR WINS</span></div></div><div class="cardbody"><h3>Habit Tracker</h3><p>A cheerful monthly habit tracker to celebrate consistency.</p><div class="cardbottom"><span class="price">€2.50</span><button class="secondary add" data-id="habit">Add to bag</button></div></div></article>
+    <article class="card" data-category="planner"><div class="cover five"><div class="mini"><small>MONTHLY MOMENTS</small><b>Fresh<br>month</b><i></i><span>IMPORTANT DATES</span><i></i><span>MONTHLY GOALS</span><i></i><span>NOTES TO SELF</span></div></div><div class="cardbody"><h3>Monthly Overview</h3><p>See your month at a glance and keep important dates close.</p><div class="cardbottom"><span class="price">€3.00</span><button class="secondary add" data-id="month">Add to bag</button></div></div></article>
+    <article class="card" data-category="template"><div class="cover six"><div class="mini"><small>IDEA NOTEBOOK</small><b>Big ideas,<br>little steps</b><i></i><span>THE IDEA</span><i></i><span>FIRST SMALL STEP</span><i></i><span>NOTES & DOODLES</span></div></div><div class="cardbody"><h3>Idea & Notes Page</h3><p>A pretty, flexible page for brainstorming and reminders.</p><div class="cardbottom"><span class="price">€1.50</span><button class="secondary add" data-id="notes">Add to bag</button></div></div></article>
+  </div>
+</section>
+<section class="about" id="about"><div class="aboutinner"><div class="eyebrow">A little hello</div><h2>Welcome to Pink Paradise ♡</h2><p>A cheerful corner for printable planners and digital templates. Our goal is to make planning feel simple, positive and personal. Pick a page, make it your own, and take things one lovely step at a time.</p></div></section>
+</main>
+<footer class="footer">© <span id="year"></span> Pink Paradise · Made with ♡<br>Demo storefront: products and prices are examples. No payments are collected on this website.</footer>
+
+<div class="drawerback" id="drawerBack" aria-hidden="true"><aside class="drawer" aria-label="Shopping bag">
+  <div class="drawerhead"><h2>Your little bag</h2><button class="close" id="closeCart" aria-label="Close bag">×</button></div>
+  <div id="cartItems"><div class="empty">Your bag is waiting for something lovely ♡</div></div>
+  <div class="carttotal"><strong>Example total</strong><strong id="cartTotal">€0.00</strong></div>
+  <div class="checkoutnote"><strong>Checkout isn't connected yet.</strong><br>This is a design preview, not a live shop. Before accepting payments or selling downloads, ask a parent or guardian to help set up a suitable store and payment account. No card or personal details are requested here.</div>
+</aside></div>
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modalbox"><button class="close" id="closeModal" aria-label="Close">×</button><h2 id="modalTitle">A little note</h2><p id="modalText"></p></div></div>
+<script>
+const catalog={
+ week:{name:"Lovely Week Planner",price:3},daily:{name:"Daily Reset Planner",price:2.5},
+ study:{name:"Study Session Template",price:2},habit:{name:"Habit Tracker",price:2.5},
+ month:{name:"Monthly Overview",price:3},notes:{name:"Idea & Notes Page",price:1.5}
+};
+const cart={};
+const $=s=>document.querySelector(s);
+const money=n=>"€"+n.toFixed(2);
+$("#year").textContent=new Date().getFullYear();
+function renderCart(){
+ const entries=Object.entries(cart).filter(([,qty])=>qty>0);
+ $("#cartCount").textContent=entries.reduce((sum,[,qty])=>sum+qty,0);
+ $("#cartTotal").textContent=money(entries.reduce((sum,[id,qty])=>sum+catalog[id].price*qty,0));
+ $("#cartItems").innerHTML=entries.length?entries.map(([id,qty])=>`<div class="cartitem"><span>${catalog[id].name}<br><small>Qty: ${qty}</small></span><span>${money(catalog[id].price*qty)}<br><button class="remove" data-remove="${id}">Remove</button></span></div>`).join(""):'<div class="empty">Your bag is waiting for something lovely ♡</div>';
+}
+document.querySelectorAll(".add").forEach(btn=>btn.addEventListener("click",()=>{const id=btn.dataset.id;cart[id]=(cart[id]||0)+1;renderCart();btn.textContent="Added ♡";setTimeout(()=>btn.textContent="Add to bag",900)}));
+$("#cartItems").addEventListener("click",e=>{const id=e.target.dataset.remove;if(id){delete cart[id];renderCart()}});
+$("#openCart").addEventListener("click",()=>{$("#drawerBack").classList.add("show");$("#drawerBack").setAttribute("aria-hidden","false")});
+function closeCart(){$("#drawerBack").classList.remove("show");$("#drawerBack").setAttribute("aria-hidden","true")}
+$("#closeCart").addEventListener("click",closeCart);
+$("#drawerBack").addEventListener("click",e=>{if(e.target===$("#drawerBack"))closeCart()});
+$("#closeModal").addEventListener("click",()=>$("#infoModal").classList.remove("show"));
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));btn.classList.add("active");document.querySelectorAll(".card").forEach(card=>{card.style.display=btn.dataset.filter==="all"||card.dataset.category===btn.dataset.filter?"":"none"})}));
+</script>
+</body></html>
